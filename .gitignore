@@ -1,0 +1,10 @@
+*
+!*/
+!.gitignore
+!.gitattributes
+!*.md
+!*.gsc
+!*.csc
+!*.gsh
+!*.lua
+!*.py
